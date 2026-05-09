@@ -1,8 +1,6 @@
 # video-downloader
 
-全平台视频下载 Skill。
-
-支持 YouTube、Bilibili、Twitter/X、抖音等主流平台，自动提取标题、智能简化文件名、去重防冲突，下载的视频保存到指定目录。
+全平台视频下载 Skill，支持 YouTube、Bilibili、Twitter/X、抖音等主流平台，自动提取标题、智能简化文件名、去重防冲突，下载的视频保存到指定目录。
 
 ## ✨ 功能特性
 
@@ -35,24 +33,24 @@
 -f bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best
 ```
 
-## 🚀 安装（作为 WorkBuddy Skill）
+## 🚀 安装
 
-### 方式一：从 Skill 市场安装（推荐）
+### 方式一：从 Skill 市场安装
 
-在 WorkBuddy 中搜索 `video-downloader` 直接安装。
+在 AI 助手的 Skill 市场中搜索 `video-downloader` 直接安装。
 
 ### 方式二：手动安装
 
 ```bash
-# 克隆本仓库到 WorkBuddy skills 目录
+# 克隆本仓库到 skills 目录
 git clone https://github.com/wudial/video-downloader.git ~/.workbuddy/skills/video-downloader
 ```
 
-重启 WorkBuddy 后即可使用。
+重启 AI 助手后即可使用。
 
 ## 📖 使用方法
 
-在 WorkBuddy 对话中直接发送视频链接：
+在对话中直接发送视频链接：
 
 ```
 下载 https://youtu.be/xxxxxxxx
@@ -69,7 +67,7 @@ Skill 会自动完成：
 
 ```
 video-downloader/
-├── SKILL.md              # WorkBuddy Skill 定义文件
+├── SKILL.md              # Skill 定义文件
 ├── scripts/
 │   └── get_title.py      # 视频标题提取脚本（UTF-8 安全）
 ├── README.md             # 本文件
@@ -102,4 +100,3 @@ video-downloader/
 ## 🙏 致谢
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — 强大的视频下载工具
-- [WorkBuddy](https://www.workbuddy.ai) — AI 助手平台
