@@ -1,0 +1,19 @@
+# WorkBuddy 本地元数据，不应上传
+_user_meta.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 下载输出（不提交下载的视频）
+downloads/
+*.mp4
+*.m4a
+*.webm
+*.f*.mp4
+*.f*.m4a
+
+# 系统文件
+.DS_Store
+Thumbs.db
