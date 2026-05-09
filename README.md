@@ -1,6 +1,6 @@
 # video-downloader
 
-全平台视频下载 Skill，专为 [WorkBuddy](https://www.workbuddy.ai) 设计。
+全平台视频下载 Skill。
 
 支持 YouTube、Bilibili、Twitter/X、抖音等主流平台，自动提取标题、智能简化文件名、去重防冲突，下载的视频保存到指定目录。
 
